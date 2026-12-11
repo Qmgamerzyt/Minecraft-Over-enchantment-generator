@@ -1,3 +1,3 @@
 # Minecraft-Over-enchantment-generator
 
-**Discord server:** [discord.gg/RJX8XNt53h](https://discord.gg/RJX8XNt53h)
+[![Discord](https://img.shields.io/badge/Discord-server-5865F2?logo=discord&logoColor=white)](https://discord.gg/RJX8XNt53h)
